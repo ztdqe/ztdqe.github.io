@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сайт Seyl переехал</title>
+<link rel="canonical" href="https://ztdqe.github.io/Seyl/">
+<h1>Сайт Seyl переехал</h1>
+<p><a href="/Seyl/">Открыть новый сайт</a></p>
+<script>
+  if (location.pathname === '/ZBrowser/' || location.pathname === '/ZBrowser/index.html') {
+    const next = new URL('/Seyl/', location.origin);
+    next.search = location.search;
+    next.hash = location.hash;
+    location.replace(next.href);
+  }
+</script>
+</html>
